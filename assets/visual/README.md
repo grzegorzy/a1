@@ -11,9 +11,13 @@
 
 Keep the process proportional to the asset. Extra views, cleanup, maps, rigging, and technical checks are conditional—not mandatory stages for every asset.
 
+### Style reference images
+
+Keep each foundation reference image as an asset under `assets/visual/style/vNN/reference-images/<asset_name>/`. Use the same naming, revision, source, candidate, and metadata conventions as other visual assets, preserving originals and recording applicable generation, approval, and licensing information. Reference images guide the style of production assets; they are not game-ready assets and do not need a `game/` export.
+
 ### Asset metadata
 
-Store a YAML record with each asset, including:
+Store a YAML record with each asset, including style reference images. Record the following where applicable; image references do not require 3D-specific fields:
 
 - Asset ID, purpose, status, selected revision, style-bible version, foundation references, and approval decisions.
 - For each generation stage: prompt, service and model/version, parameters, seed and task ID when available, input references, output paths, and date. Include applicable source and licensing information.
